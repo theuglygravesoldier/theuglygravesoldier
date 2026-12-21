@@ -28,7 +28,7 @@
 
 <p align="center"><sub>ASM x86/x64 &nbsp;·&nbsp; RUST &nbsp;·&nbsp; C#/.NET &nbsp;·&nbsp; JAVA &nbsp;·&nbsp; LUA &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; UNITY &nbsp;·&nbsp; JS &nbsp;·&nbsp; CANVAS 2D &nbsp;·&nbsp; AFTER EFFECTS &nbsp;·&nbsp; CLOUDFLARE WORKERS</sub></p>
 
-<img src="marquee.gif" alt="Reverse engineering · Game &amp; tooling · Web &amp; motion · Bots &amp; automation · Dark aesthetics" width="100%" />
+<img src="marquee.svg" alt="Reverse engineering · Game &amp; tooling · Web &amp; motion · Bots &amp; automation · Dark aesthetics" width="100%" />
 
 <table>
   <tr>
