@@ -1,17 +1,17 @@
-<a href="https://uglygravesoldier.cyou/"><img width="100%" alt="The Silence — uglygravesoldier" src="https://raw.githubusercontent.com/theuglygravesoldier/theuglygravesoldier/main/banner.png"></a>
+<p align="center">
+  <a href="https://uglygravesoldier.cyou/"><img width="100%" alt="The Silence — uglygravesoldier" src="https://raw.githubusercontent.com/theuglygravesoldier/theuglygravesoldier/main/banner.png"></a>
+  <img width="100%" alt="Reverse engineering, game development, web and motion" src="https://raw.githubusercontent.com/theuglygravesoldier/theuglygravesoldier/main/marquee.svg">
+</p>
 
 I write game tools in **C#** and **Rust** and reverse engineer **x86 / x64** binaries.
 
 ## Projects
 
-**[uglygravesoldier.cyou](https://uglygravesoldier.cyou/)**  
-My portfolio runs on a single Cloudflare Worker. I draw the animations with Canvas 2D.
+<p align="center">
+  <a href="https://uglygravesoldier.cyou/"><img width="49%" alt="Portfolio — uglygravesoldier.cyou" src="https://raw.githubusercontent.com/theuglygravesoldier/theuglygravesoldier/main/portfolio.svg"></a>
+  <a href="https://electrowave.cc/"><img width="49%" alt="Electrowave — Roblox / Lua scripts" src="https://raw.githubusercontent.com/theuglygravesoldier/theuglygravesoldier/main/electrowave.svg"></a>
+</p>
 
-**[Electrowave](https://electrowave.cc/)**  
-A library of Lua scripts for Roblox.
-
-**[RemoverAiSteps](https://t.me/RemoverAiSteps_bot)** · Telegram bot
-
----
-
-[Telegram](https://t.me/uglygravesoldier) · Discord `uglygravesoldier` · [Buy me a coffee](https://www.buymeacoffee.com/uglygravesoldier)
+<p align="center">
+  <a href="https://t.me/uglygravesoldier">Telegram</a> &nbsp;·&nbsp; Discord <code>uglygravesoldier</code> &nbsp;·&nbsp; <a href="https://www.buymeacoffee.com/uglygravesoldier">Buy me a coffee</a>
+</p>
